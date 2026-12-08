@@ -1,8 +1,8 @@
 ---
-title: Research
+title: 科研成果
 nav:
   order: 1
-  tooltip: Published works
+  tooltip: 学术论文与研究成果
 ---
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
