@@ -1,8 +1,8 @@
 ---
-title: Contact
+title: 	联系我们
 nav:
   order: 5
-  tooltip: Email, address, and location
+  tooltip: 招生信息与联系方式
 ---
 
 # {% include icon.html icon="fa-regular fa-envelope" %}Contact
