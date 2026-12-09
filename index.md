@@ -1,6 +1,10 @@
 ---
 layout: default
 permalink: /
+title: 首页
+nav:
+  order: 0
+  tooltip: 返回网站首页
 ---
 
 # 能源经济与管理研究团队
