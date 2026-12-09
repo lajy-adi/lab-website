@@ -1,8 +1,8 @@
 ---
-title: Projects
+title: 科研项目
 nav:
   order: 2
-  tooltip: Software, datasets, and more
+  tooltip: 科研项目与学术合作
 ---
 
 # {% include icon.html icon="fa-solid fa-wrench" %}Projects
