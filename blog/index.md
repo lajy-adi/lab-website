@@ -1,21 +1,16 @@
 ---
+layout: default
+permalink: /blog/
 title: 新闻动态
 nav:
   order: 4
   tooltip: 学术交流与团队动态
 ---
 
-# {% include icon.html icon="fa-solid fa-feather-pointed" %}Blog
+# 新闻动态
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+<p class="eem-kicker">NEWS &amp; EVENTS</p>
 
-{% include section.html %}
+团队学术交流、科研进展、会议活动及学生发展动态将在本栏目发布。
 
-{% include search-box.html %}
-
-{% include tags.html tags=site.tags %}
-
-{% include search-info.html %}
-
-{% include list.html data="posts" component="post-excerpt" %}
+目前暂无经确认的新闻内容。

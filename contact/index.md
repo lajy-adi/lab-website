@@ -1,77 +1,35 @@
 ---
-title: 	联系我们
+layout: default
+permalink: /contact/
+title: 联系我们
 nav:
   order: 5
   tooltip: 招生信息与联系方式
 ---
 
-# {% include icon.html icon="fa-regular fa-envelope" %}Contact
+# 招生与联系
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+<p class="eem-kicker">JOIN US &amp; CONTACT</p>
 
-{%
-  include button.html
-  type="email"
-  text="jane@smith.com"
-  link="jane@smith.com"
-%}
-{%
-  include button.html
-  type="phone"
-  text="(555) 867-5309"
-  link="+1-555-867-5309"
-%}
-{%
-  include button.html
-  type="address"
-  tooltip="Our location on Google Maps for easy navigation"
-  link="https://www.google.com/maps"
-%}
+<div class="eem-join"><h2>敬畏科研，热爱科研</h2><p>真做学问，做真学问。</p><p>欢迎对能源管理与环境政策、人工智能与绿色发展感兴趣的同学关注课题组。</p></div>
 
-{% include section.html %}
+## 研究方向
 
-{% capture col1 %}
+- 能源管理与环境政策
+- 人工智能与绿色发展
 
-{%
-  include figure.html
-  image="images/photo.jpg"
-  caption="Lorem ipsum"
-%}
+## 招生说明
 
-{% endcapture %}
+招生专业、名额、申请条件与时间以中国石油大学（华东）当年正式招生通知及导师确认的信息为准。
 
-{% capture col2 %}
+## 联系方式
 
-{%
-  include figure.html
-  image="images/photo.jpg"
-  caption="Lorem ipsum"
-%}
+导师：王强 教授、博士生导师
 
-{% endcapture %}
+所在学校：中国石油大学（华东）
 
-{% include cols.html col1=col1 col2=col2 %}
+团队公开邮箱及具体联系方式将在核实后补充。
 
-{% include section.html dark=true %}
+[中国石油大学（华东）官网](https://www.upc.edu.cn/)
 
-{% capture col1 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% capture col2 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% capture col3 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% include cols.html col1=col1 col2=col2 col3=col3 %}
+[查看导师及人才培养情况]({{ "/team/" | relative_url }})
