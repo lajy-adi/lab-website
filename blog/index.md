@@ -1,8 +1,8 @@
 ---
-title: Blog
+title: 新闻动态
 nav:
   order: 4
-  tooltip: Musings and miscellany
+  tooltip: 学术交流与团队动态
 ---
 
 # {% include icon.html icon="fa-solid fa-feather-pointed" %}Blog
