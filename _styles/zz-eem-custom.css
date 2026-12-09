@@ -1,0 +1,30 @@
+/* Research group visual layer: does not replace template styles. */
+.eem-home,.eem-block,.eem-profile,.eem-join,.eem-metrics,.eem-grid,.eem-links{box-sizing:border-box;width:100%}
+.eem-intro{text-align:center;max-width:900px;margin:0 auto 36px}
+.eem-kicker{font-size:.78rem!important;letter-spacing:.13em;font-weight:700!important;color:#177e83!important;text-align:inherit;margin:0 0 10px!important;line-height:1.6!important}
+.eem-intro h1{font-size:clamp(1.9rem,4vw,3rem);font-weight:700;line-height:1.3;margin:8px 0 12px;color:var(--text)}
+.eem-en{font-size:1rem;color:var(--gray);text-align:center;margin:0 0 18px!important}
+.eem-intro p:not(.eem-kicker){line-height:1.8;text-align:center}
+.eem-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:20px 0}
+.eem-button,.eem-button:visited{display:inline-block;background:#17676f;color:#fff!important;text-decoration:none!important;border:1px solid #17676f;border-radius:6px;padding:10px 20px;font-weight:600;line-height:1.5}
+.eem-button:hover{background:#124c59;color:white!important}
+.eem-outline,.eem-outline:visited{background:transparent;color:var(--text)!important;border-color:#649da3}
+.eem-outline:hover{color:#fff!important}
+.eem-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;border-radius:10px;overflow:hidden;background:#37616e;margin:26px 0 50px;color:white}
+.eem-metrics>div{background:#13374c;padding:25px 10px;text-align:center;display:flex;flex-direction:column;gap:5px;justify-content:center}
+.eem-metrics strong{font-size:2rem;line-height:1.3;color:#a0e6d2;font-weight:700}.eem-metrics span{font-weight:600}.eem-metrics small{font-size:.78rem;color:#c3d5de;line-height:1.5}
+.eem-block{margin:45px 0;text-align:left}.eem-block h2{font-size:1.65rem;margin:4px 0 22px;text-align:left;line-height:1.4}
+.eem-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:20px 0}
+.eem-card{border:1px solid var(--light-gray);border-radius:10px;overflow:hidden;background:var(--background);box-shadow:0 3px 14px #00000009;min-width:0}
+.eem-art{height:150px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px;color:white;padding:10px;text-align:center;background:linear-gradient(135deg,#153c58,#227e85)}
+.eem-art-ai{background:linear-gradient(135deg,#142d52,#257564)}.eem-art i{font-size:38px;color:#c5f1e8}.eem-art span{font-size:.7rem;letter-spacing:.09em;font-weight:600}
+.eem-card-body{padding:20px}.eem-card-body h3{font-size:1.25rem;margin:0 0 10px;text-align:left;line-height:1.5}.eem-card-body p{font-size:1rem;line-height:1.8;margin:0;text-align:left}
+.eem-profile{display:grid;grid-template-columns:140px 1fr;gap:28px;align-items:center;border:1px solid var(--light-gray);padding:26px;border-radius:10px;background:var(--background-alt)}
+.eem-profile h2{margin:4px 0 8px;border:0}.eem-profile p{margin:5px 0;text-align:left;line-height:1.7}
+.eem-monogram{display:grid;place-items:center;width:125px;height:125px;background:#173c57;border-radius:50%;font-size:2.3rem;font-weight:700;color:#d4f2ec;letter-spacing:.04em;align-self:center;justify-self:center}
+.eem-text-link{font-weight:600;color:#178087!important}
+.eem-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.eem-links a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-decoration:none;color:var(--text);border:1px solid var(--light-gray);border-radius:8px;padding:23px 9px;text-align:center}.eem-links a:hover{border-color:#25878b;background:var(--background-alt)}.eem-links i{font-size:1.5rem;color:#178087}.eem-links span{font-size:.8rem;color:var(--gray)}
+.eem-join{background:#14364d;border-radius:10px;padding:36px 20px;text-align:center;color:#fff;margin:36px 0}.eem-join h2{color:#fff;border:0;margin:8px 0;text-align:center}.eem-join p{color:#d9e9ed;text-align:center;margin:10px 0}.eem-join .eem-kicker{color:#9ce0ce!important}.eem-join .eem-button{margin-top:10px;background:#207a78;border-color:#207a78}
+header[data-big].background:before{opacity:.65}header[data-big] .title{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:600}header .subtitle{opacity:.9!important}header nav a:hover{color:#9de5d0!important}
+@media(max-width:700px){.eem-grid,.eem-links{grid-template-columns:repeat(2,minmax(0,1fr))}.eem-profile{grid-template-columns:1fr;text-align:center}.eem-profile p,.eem-profile h2{text-align:center}.eem-profile>div:last-child{text-align:center}.eem-metrics{grid-template-columns:1fr}.eem-metrics>div{padding:17px}.eem-card-body{padding:15px}.eem-art{height:120px}}
+@media(max-width:460px){.eem-grid{grid-template-columns:1fr}.eem-intro h1{font-size:1.9rem}}
